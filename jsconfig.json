@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "checkJs": true,
+    "lib": ["dom", "ES2020"]
+  }
+}

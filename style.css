@@ -1,0 +1,29 @@
+#inspector {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    width: 200px;
+    margin: 10px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+}
+
+#objects {
+    padding-left: 10px;
+}
+
+#params {
+    padding-left: 10px;
+}
+
+.inline {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
